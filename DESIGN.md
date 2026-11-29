@@ -2,8 +2,6 @@
 
 By Aliya Lawton
 
-Video overview: https://youtu.be/CmeTGyJJ1Ok
-
 ## Scope
 
 The Backlog is a database designed to support ticket requests, both Ideas and Bugs, along with additional information about the ticket assignees, verification status and completion.
